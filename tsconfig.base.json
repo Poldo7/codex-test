@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "baseUrl": ".",
+    "paths": {
+      "@smartday/ui/*": ["packages/ui/src/*"],
+      "@smartday/contracts/*": ["packages/contracts/src/*"]
+    }
+  }
+}

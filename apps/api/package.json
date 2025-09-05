@@ -1,0 +1,12 @@
+{
+  "name": "@smartday/api",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "node src/index.ts"
+  },
+  "dependencies": {
+    "fastify": "4.21.0",
+    "pino": "8.0.0"
+  }
+}
